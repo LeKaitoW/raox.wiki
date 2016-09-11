@@ -1,1 +1,6 @@
-qqq
+- [Как собрать под Ubuntu](https://github.com/aurusov/raox/blob/release/current/README.md)
+- [Как собрать под Windows](https://github.com/aurusov/raox/blob/release/current/README.md)
+- [git-flow](https://github.com/aurusov/raox/blob/release/current/gitflow.md)
+- [Что почитать](https://github.com/aurusov/raox/wiki/%D0%A7%D1%82%D0%BE-%D0%BF%D0%BE%D1%87%D0%B8%D1%82%D0%B0%D1%82%D1%8C)
+- [Настройки Эклипса](https://github.com/aurusov/raox/wiki/%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%BA%D0%B8-%D0%AD%D0%BA%D0%BB%D0%B8%D0%BF%D1%81%D0%B0)
+- [Лайф хаки](https://github.com/aurusov/raox/wiki/%D0%9B%D0%B0%D0%B9%D1%84-%D1%85%D0%B0%D0%BA%D0%B8)
