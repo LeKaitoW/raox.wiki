@@ -1,4 +1,4 @@
-[Русская документация](http://nginx.org/ru/)
+[Русская документация](http://nginx.org/ru/), [список директив](http://nginx.org/ru/docs/dirindex.html)
 
 Установка
 ```
