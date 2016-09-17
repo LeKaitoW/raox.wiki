@@ -9,7 +9,7 @@ cd poco-1.7.5
 
 Компилируем и устанавливаем
 ```
-./configure --static
+./configure --static --no-tests
 make -j$(nproc)
 sudo make install
 ```
