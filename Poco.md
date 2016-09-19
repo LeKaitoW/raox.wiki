@@ -1,4 +1,4 @@
-[Poco](https://pocoproject.org)
+Сайт [Poco](https://pocoproject.org)
 
 Качаем *Basic Edition* для Убунты, сейчас это https://pocoproject.org/releases/poco-1.7.5/poco-1.7.5.tar.gz. Разархивируем и заходим в папку
 ```
